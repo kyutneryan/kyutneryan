@@ -1,69 +1,70 @@
-## Hello! I'm Hayk 👋
+<div align="center">
 
-[![Linkedin Badge](https://img.shields.io/badge/Linkedin-e4e4e7?style=for-the-badge&logo=linkedin&logoColor=%230A66C2)](https://www.linkedin.com/in/kyutneryan/)
-[![Gmail Badge](https://img.shields.io/badge/Gmail-e4e4e7?style=for-the-badge&logo=gmail&logoColor=%23EA4335)](mailto:hayk.kyutneryan@gmail.com)
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=30&duration=3000&pause=800&color=6366F1&center=true&vCenter=true&width=640&height=60&lines=Hi%2C+I'm+Hayk+%F0%9F%91%8B;Senior+Software+Engineer;React+%C2%B7+Next.js+%C2%B7+React+Native+%C2%B7+Node.js;I+build+AI-powered+products" alt="Hi, I'm Hayk" />
 
-# GitHub Analytics
+**Senior Software Engineer** · Yerevan, Armenia 🇦🇲 · 6 years shipping web & mobile products
 
-<div >
-    <img height="180em" width="49%" src="https://github-readme-stats-eight-theta.vercel.app/api?username=kyutneryan&show_icons=true&theme=default&include_all_commits=true&count_private=false"/>
-    <img height="180em" width="49%" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=kyutneryan&layout=compact&langs_count=8&theme=default"/>
+<a href="https://www.linkedin.com/in/kyutneryan/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:hayk.kyutneryan@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://medium.com/@iamkyutneryan"><img src="https://img.shields.io/badge/Medium-000000?style=flat-square&logo=medium&logoColor=white" alt="Medium" /></a>
+<img src="https://komarev.com/ghpvc/?username=kyutneryan&style=flat-square&color=6366F1&label=Profile+views" alt="Profile views" />
+
 </div>
 
-# Tech Stack
+---
 
-Technologies I've Learned and Mastered Throughout My Programming Journey
+### 🧑‍💻 About me
 
-#### Languages:
+I'm a full-stack engineer who likes owning features end to end: from the database and API, through the web and mobile UI, to the AI layer on top. I care about clean architecture, fast UIs and tests that actually catch bugs.
 
-![Javascript](https://img.shields.io/badge/JavaScript-e4e4e7?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![TypeScript](https://img.shields.io/badge/Typescript-e4e4e7?style=for-the-badge&logo=typescript&logoColor=%233178C6)
-![Swift](https://img.shields.io/badge/Swift-e4e4e7?style=for-the-badge&logo=swift&logoColor=%23F05138)
-![Kotlin](https://img.shields.io/badge/Kotlin-e4e4e7?style=for-the-badge&logo=kotlin&logoColor=%237F52FF)
-![Python](https://img.shields.io/badge/Python-e4e4e7?style=for-the-badge&logo=python&logoColor=%233776AB)
+| 💼 Now | |
+|---|---|
+| **Senior Software Engineer @ Formally** · Remote (SF) | Legal collaboration platform simplifying U.S. immigration — Next.js app, Node.js/Express API, browser extension and an AI agent service. **1,400+ merged PRs.** |
+| **Software Engineer @ BeeWeb** | Web & mobile apps for HealthTech, food delivery, social and logistics clients. |
 
-#### Technologies:
+### ✨ Highlights
 
-![Mobile Development](https://img.shields.io/badge/Mobile_Development-e4e4e7?style=for-the-badge)
-![Web Development](https://img.shields.io/badge/Web_Development-e4e4e7?style=for-the-badge)
+- 🤖 **AI** — features for *Quill*, an in-app AI agent (multi-step tasks, resumable reviews), plus AI drafting tools with prompt/persona libraries and track-changes redlines
+- ⚡ **Migrations** — React 16 → Next.js 15 → **Next.js 16 + React 19** on a large production app
+- 🎨 **Design systems** — led the dark-mode rollout and design-system migration across every user role
+- 🧩 **Browser extensions** — autofill for U.S. government immigration forms (DOL PERM, LCA, USCIS I-129)
+- 🔐 **Security** — server-enforced MFA, SSO enforcement and permission-scoped API access
+- 📱 **Mobile** — took a React Native app from first commit to the **App Store & Google Play** (Stripe, Firebase Auth, rich push, custom TurboModule)
+- 🎥 **Real-time** — Zoom SDK video consultations, Apple Pay/Wallet and Arabic RTL for a dental clinic app
+- 🎓 **Platforms** — subscription education platform on Next.js + Stripe + AWS with HLS adaptive streaming
 
-#### Frontend:
+### 🛠 Tech stack
 
-![React](https://img.shields.io/badge/-React-e4e4e7?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![React Native](https://img.shields.io/badge/-React_Native-e4e4e7?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![NextJs](https://img.shields.io/badge/-NextJS-e4e4e7?style=for-the-badge&logo=nextdotjs&logoColor=%23000000)
-![JavaScript](https://img.shields.io/badge/-JavaScript-e4e4e7?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![HTML5](https://img.shields.io/badge/-HTML5-e4e4e7?style=for-the-badge&logo=html5&logoColor=%23E34F26)
-![CSS3](https://img.shields.io/badge/-CSS3-e4e4e7?style=for-the-badge&logo=css3&logoColor=%231572B6)
-![SCSS](https://img.shields.io/badge/-SCSS-e4e4e7?style=for-the-badge&logo=SASS&logoColor=%23CC6699)
-![Material_UI](https://img.shields.io/badge/-Material_UI-e4e4e7?style=for-the-badge&logo=material-ui&logoColor=%23007FFF)
-![Bootstrap](https://img.shields.io/badge/-Bootstrap-e4e4e7?style=for-the-badge&logo=bootstrap&logoColor=%237952B3)
-![Chakra UI](https://img.shields.io/badge/Chakra_UI-e4e4e7?style=for-the-badge&logo=chakraui&logoColor=%23319795)
-![Ant Design](https://img.shields.io/badge/Ant_Design-e4e4e7?style=for-the-badge&logo=antdesign&logoColor=%230170FE)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-e4e4e7?style=for-the-badge&logo=antdesign&logoColor=%2306B6D4)
+<p align="center"><b>Languages</b><br/><br/>
+<img src="https://skillicons.dev/icons?i=js,ts,swift,kotlin,python&perline=10" alt="Languages" />
+</p>
 
-#### Backend:
+<p align="center"><b>Frontend & Mobile</b><br/><br/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,sass,tailwind,materialui,bootstrap&perline=10" alt="Frontend" />
+</p>
 
-![NodeJS](https://img.shields.io/badge/-NodeJS-e4e4e7?style=for-the-badge&logo=node.js&logoColor=%235FA04E)
-![ExpressJS](https://img.shields.io/badge/-Express-e4e4e7?style=for-the-badge&logo=express&logoColor=%23000000)
-![NestJS](https://img.shields.io/badge/-NestJS-e4e4e7?style=for-the-badge&logo=nestjs&logoColor=%23E0234E)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-e4e4e7?style=for-the-badge&logo=postgresql&logoColor=%234169E1)
-![MySQL](https://img.shields.io/badge/-MySQL-e4e4e7?style=for-the-badge&logo=mysql&logoColor=%234479A1)
-![MongoDB](https://img.shields.io/badge/-MongoDB-e4e4e7?style=for-the-badge&logo=mongodb&logoColor=%2347A248)
-![Prisma](https://img.shields.io/badge/Prisma-e4e4e7?style=for-the-badge&logo=prisma&logoColor=%232D3748)
+<p align="center"><b>Backend & Data</b><br/><br/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,postgres,mysql,mongodb,prisma&perline=10" alt="Backend" />
+</p>
 
-#### Cloud Base Technologies:
+<p align="center"><b>Cloud, DevOps & Testing</b><br/><br/>
+<img src="https://skillicons.dev/icons?i=aws,firebase,vercel,githubactions,jest,git,gitlab&perline=10" alt="Cloud and tools" />
+</p>
 
-![AWS](https://img.shields.io/badge/AWS-e4e4e7?style=for-the-badge&logo=amazonwebservices&logoColor=%23232F3E)
-![Vercel](https://img.shields.io/badge/-Vercel-e4e4e7?style=for-the-badge&logo=vercel&logoColor=%23000000)
-![Digital Ocean](https://img.shields.io/badge/Digital_Ocean-e4e4e7?style=for-the-badge&logo=digitalocean&logoColor=%230080FF)
-![Firebase](https://img.shields.io/badge/-Firebase-e4e4e7?style=for-the-badge&logo=Firebase&logoColor=%23DD2C00)
+<p align="center">
+<img src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white" alt="Stripe" />
+<img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" alt="Playwright" />
+<img src="https://img.shields.io/badge/Testing_Library-E33332?style=flat-square&logo=testinglibrary&logoColor=white" alt="Testing Library" />
+<img src="https://img.shields.io/badge/Chakra_UI-319795?style=flat-square&logo=chakraui&logoColor=white" alt="Chakra UI" />
+<img src="https://img.shields.io/badge/Ant_Design-0170FE?style=flat-square&logo=antdesign&logoColor=white" alt="Ant Design" />
+<img src="https://img.shields.io/badge/DigitalOcean-0080FF?style=flat-square&logo=digitalocean&logoColor=white" alt="DigitalOcean" />
+</p>
 
-#### OS & IDE & Tools:
+---
 
-![Mac](https://img.shields.io/badge/-Mac-e4e4e7?style=for-the-badge&logo=macos&logoColor=%23000000)
-![Windows](https://img.shields.io/badge/-Windows-e4e4e7?style=for-the-badge&logo=windows)
-![Ubuntu](https://img.shields.io/badge/-Ubuntu-e4e4e7?style=for-the-badge&logo=ubuntu&logoColor=%23E95420)
-![Git](https://img.shields.io/badge/-Git-e4e4e7?style=for-the-badge&logo=git&logoColor=%23F05032)
-![GitHub](https://img.shields.io/badge/-GitHub-e4e4e7?style=for-the-badge&logo=github&logoColor=%23181717)
-![Gitlab](https://img.shields.io/badge/-Gitlab-e4e4e7?style=for-the-badge&logo=gitlab&logoColor=%23FC6D26)
+<div align="center">
+
+**Open to interesting product work — especially where web, mobile and AI meet.**<br/>
+Say hi on [LinkedIn](https://www.linkedin.com/in/kyutneryan/) or by [email](mailto:hayk.kyutneryan@gmail.com) 👋
+
+</div>
