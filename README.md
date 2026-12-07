@@ -24,7 +24,7 @@ I'm a full-stack engineer who likes owning features end to end: from the databas
 
 ### ✨ Highlights
 
-- 🤖 **AI** — features for *Quill*, an in-app AI agent (multi-step tasks, resumable reviews), plus AI drafting tools with prompt/persona libraries and track-changes redlines
+- 🤖 **AI** — features for the in-app AI agent (multi-step tasks, resumable reviews), plus AI drafting tools with prompt/persona libraries and track-changes redlines
 - ⚡ **Migrations** — React 16 → Next.js 15 → **Next.js 16 + React 19** on a large production app
 - 🎨 **Design systems** — led the dark-mode rollout and design-system migration across every user role
 - 🧩 **Browser extensions** — autofill for U.S. government immigration forms (DOL PERM, LCA, USCIS I-129)
